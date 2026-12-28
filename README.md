@@ -2,7 +2,7 @@
 
 I'm a Computer Science student at DY Patil University in Pune, graduating in 2027. Most of my work is data science in Python. In my recent projects I write down the pass marks before the final test runs, and the README says which ones I missed.
 
-From May to July 2026 I was a data analyst intern at Adept. I [cleaned and analysed 2.96 million New York taxi trips](https://github.com/TanayMomle/NYC-Taxi-Big-Data-Analysis) with PySpark, trained models that [predict which employees will leave](https://github.com/TanayMomle/Employee-Attrition-Predictive-Analysis) on IBM's sample data, and put the same data into an [HR dashboard](https://github.com/TanayMomle/HR-Analytics-Dashboard) with filters. I also built a [classifier for movie reviews](https://github.com/TanayMomle/Sentiment-Analysis-NLP), which gets about 90 of 100 right.
+From May to July 2026 I was a data analyst intern at Adept. I cleaned and analysed a dataset of about 3 million rows with PySpark, trained models that [predict which employees will leave](https://github.com/TanayMomle/Employee-Attrition-Predictive-Analysis) on IBM's sample data, and put the same data into an [HR dashboard](https://github.com/TanayMomle/HR-Analytics-Dashboard) with filters. I also built a [classifier for movie reviews](https://github.com/TanayMomle/Sentiment-Analysis-NLP), which gets about 90 of 100 right.
 
 In summer 2025 I was a web development intern at Elite Tech.
 
